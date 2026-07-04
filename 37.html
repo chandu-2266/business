@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Acme Business — Responsive Template</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<style>
+		:root{--primary:#0d6efd;--muted:#6c757d}
+		body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;line-height:1.6}
+		header{background:linear-gradient(90deg,rgba(13,110,253,.06),transparent);}
+		.hero{min-height:60vh;display:flex;align-items:center}
+		.card-img-top{object-fit:cover;height:180px}
+		.nav-link.active{font-weight:600}
+		footer{background:#0f1724;color:#fff;padding:2rem 0}
+		@media(min-width:768px){.hero{min-height:70vh}}
+		/* simple gallery grid */
+		.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0.75rem}
+	</style>
+</head>
+<body>
+	<header class="sticky-top bg-white shadow-sm">
+		<nav class="container navbar navbar-expand-lg">
+			<a class="navbar-brand fw-bold" href="#home" data-route>Acme Business</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"> 
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="nav">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item"><a class="nav-link" href="#home" data-route>Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="#about" data-route>About</a></li>
+					<li class="nav-item"><a class="nav-link" href="#services" data-route>Services</a></li>
+					<li class="nav-item"><a class="nav-link" href="#gallery" data-route>Gallery</a></li>
+					<li class="nav-item"><a class="nav-link" href="#contact" data-route>Contact</a></li>
+				</ul>
+			</div>
+		</nav>
+	</header>
+
+	<main class="container my-5">
+		<!-- Home -->
+		<section id="home" class="hero" data-page>
+			<div class="row align-items-center">
+				<div class="col-md-6">
+					<h1 class="display-5">We build solutions that grow your business</h1>
+					<p class="lead text-muted">Digital strategy, design, and engineering to boost conversions and brand trust.</p>
+					<p>
+						<a class="btn btn-primary me-2" href="#contact" data-route>Get a Quote</a>
+						<a class="btn btn-outline-secondary" href="#services" data-route>Our Services</a>
+					</p>
+				</div>
+				<div class="col-md-6 d-none d-md-block">
+					<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200&q=80&auto=format&fit=crop" class="img-fluid rounded" alt="business">
+				</div>
+			</div>
+		</section>
+
+		<!-- About -->
+		<section id="about" class="my-5" data-page hidden>
+			<header><h2>About Us</h2></header>
+			<p class="text-muted">Acme Business is a full-service agency delivering design, development and marketing for ambitious brands.</p>
+			<div class="row">
+				<div class="col-md-4">
+					<h5>Our Vision</h5>
+					<p>Deliver measurable outcomes and delightful experiences.</p>
+				</div>
+				<div class="col-md-4">
+					<h5>Our Approach</h5>
+					<p>Research-driven, iterative design, and scalable engineering.</p>
+				</div>
+				<div class="col-md-4">
+					<h5>Our Values</h5>
+					<p>Integrity, quality, and continuous improvement.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Services -->
+		<section id="services" class="my-5" data-page hidden>
+			<header><h2>Services</h2></header>
+			<div class="row gy-4">
+				<div class="col-md-4">
+					<article class="card h-100">
+						<img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=60&auto=format&fit=crop" class="card-img-top" alt="design">
+						<div class="card-body">
+							<h5 class="card-title">Design & UX</h5>
+							<p class="card-text text-muted">User-centered design to increase engagement and retention.</p>
+						</div>
+					</article>
+				</div>
+				<div class="col-md-4">
+					<article class="card h-100">
+						<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=60&auto=format&fit=crop" class="card-img-top" alt="dev">
+						<div class="card-body">
+							<h5 class="card-title">Web & App Development</h5>
+							<p class="card-text text-muted">Modern, performant web and mobile applications.</p>
+						</div>
+					</article>
+				</div>
+				<div class="col-md-4">
+					<article class="card h-100">
+						<img src="https://images.unsplash.com/photo-1494173853739-c21f58b16055?w=800&q=60&auto=format&fit=crop" class="card-img-top" alt="marketing">
+						<div class="card-body">
+							<h5 class="card-title">Marketing & Strategy</h5>
+							<p class="card-text text-muted">Performance marketing and brand strategy to drive growth.</p>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Gallery -->
+		<section id="gallery" class="my-5" data-page hidden>
+			<header><h2>Gallery</h2></header>
+			<div class="gallery-grid mt-3">
+				<!-- placeholders -->
+				<img class="img-fluid rounded" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=60&auto=format&fit=crop" alt="1">
+				<img class="img-fluid rounded" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=60&auto=format&fit=crop" alt="2">
+				<img class="img-fluid rounded" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800&q=60&auto=format&fit=crop" alt="3">
+				<img class="img-fluid rounded" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=60&auto=format&fit=crop" alt="4">
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section id="contact" class="my-5" data-page hidden>
+			<header><h2>Contact Us</h2></header>
+			<div class="row">
+				<div class="col-md-6">
+					<form id="contactForm" novalidate>
+						<div class="mb-3">
+							<label class="form-label">Name</label>
+							<input type="text" name="name" class="form-control" required>
+							<div class="invalid-feedback">Please enter your name.</div>
+						</div>
+						<div class="mb-3">
+							<label class="form-label">Email</label>
+							<input type="email" name="email" class="form-control" required>
+							<div class="invalid-feedback">Please enter a valid email.</div>
+						</div>
+						<div class="mb-3">
+							<label class="form-label">Message</label>
+							<textarea name="message" rows="5" class="form-control" required></textarea>
+							<div class="invalid-feedback">Message cannot be empty.</div>
+						</div>
+						<button class="btn btn-primary" type="submit">Send Message</button>
+						<div id="formAlert" class="mt-3" role="status" aria-live="polite"></div>
+					</form>
+				</div>
+				<div class="col-md-6 text-muted">
+					<h5>Office</h5>
+					<p>123 Business Rd, City, Country<br>Mon—Fri: 9am — 6pm</p>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="container text-center">
+			<p class="mb-0">© <span id="year"></span> Acme Business. All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+	<script>
+		// simple SPA routing via hash
+		const pages = document.querySelectorAll('[data-page]');
+		const navLinks = document.querySelectorAll('[data-route]');
+		function show(hash){
+			const id = (hash||'#home').replace('#','');
+			pages.forEach(p=>p.hidden = p.id!==id);
+			navLinks.forEach(a=>{ a.classList.toggle('active', (a.getAttribute('href')===('#'+id)) ); });
+		}
+		window.addEventListener('hashchange',()=>show(location.hash));
+		show(location.hash||'#home');
+
+		// contact form validation
+		const form = document.getElementById('contactForm');
+		const alertEl = document.getElementById('formAlert');
+		form.addEventListener('submit', e=>{
+			e.preventDefault();
+			if(!form.checkValidity()){
+				form.classList.add('was-validated');
+				alertEl.innerHTML = '<div class="text-danger">Please fix the errors above.</div>';
+				return;
+			}
+			// fake submit
+			alertEl.innerHTML = '<div class="text-success">Message sent. We will contact you soon.</div>';
+			form.reset(); form.classList.remove('was-validated');
+		});
+
+		// small enhancements
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>
